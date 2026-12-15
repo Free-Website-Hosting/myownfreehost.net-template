@@ -1,1 +1,1 @@
-MyOwnFreeHost.net free reseller hosting template http://eu.com.ge
+myownfreehost.net free reseller hosting template for http://eu.com.ge free website hosting.
